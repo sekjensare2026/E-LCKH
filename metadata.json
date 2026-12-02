@@ -1,0 +1,6 @@
+{
+  "name": "E-LCKH",
+  "description": "Aplikasi Laporan Capaian Kinerja Harian (LCKH) berbasis PWA dengan integrasi Google Sheets bulanan otomatis dan cetak laporan resmi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
